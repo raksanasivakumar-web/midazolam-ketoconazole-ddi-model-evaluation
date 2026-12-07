@@ -2,7 +2,7 @@
 
 Simulation study. A reversible CYP3A4 inhibition model of oral midazolam with ketoconazole is calibrated to published single-dose AUC ratios, then used to predict published dosing-time and 12-day ratios that were not used for fitting. Four structural assumptions are compared. No patient data.
 
-Run: open `ddi_midazolam_ketoconazole_evaluation.R` in RStudio and Source (about 5-10 minutes, tidyverse only). Outputs go to `outputs/`. Protocol: `PROTOCOL.md`. All parameters and their sources: `outputs/parameters_and_sources.csv`.
+Run: open `ddi_midazolam_ketoconazole_evaluation.R` in RStudio and Source (about 5-10 minutes, tidyverse only). The script writes its results to an `outputs/` folder; in this repository the same files are in the top folder. Protocol: `PROTOCOL.md`. All parameters and their sources: `parameters_and_sources.csv`.
 
 Ketoconazole two-compartment constants (V1 50.87 L, k12 0.0993, k21 0.1349 per h) were solved so that the distribution half-life (1.6 h), elimination half-life (7.7 h), clearance at 200 mg (14.7 L/h) and apparent volume (88.3 L) of Huang et al. 1986 are reproduced.
 
