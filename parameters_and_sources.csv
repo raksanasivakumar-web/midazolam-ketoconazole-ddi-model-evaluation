@@ -1,0 +1,14 @@
+parameter,value,source
+Midazolam systemic clearance (L/h),22.2,"Thummel 1996, PMID 8646820"
+Midazolam gut availability Fg,0.57,Thummel 1996 (gut extraction 0.43)
+Midazolam liver extraction,0.44,Thummel 1996
+Midazolam volume (L),63,"Malacrida 1992, PMID 1643892 (0.9 L/kg x 70 kg)"
+Midazolam oral absorption rate (1/h),2.1,Assumed
+Fraction of midazolam clearance by CYP3A4 (fm),0.92,Assumed; varied 0.80-0.95
+Ketoconazole unbound fraction,0.01,"Korting 1989, PMID 2747741 (99.0% bound)"
+Ketoconazole apparent clearance 200/400/800 mg (L/h),14.7 / 7.42 / 4.80,"Huang 1986, PMID 3767339"
+"Ketoconazole half-lives, distribution / elimination (h)",1.6 / 7.7,Huang 1986
+Ketoconazole apparent volume (L),88.3,Huang 1986
+"Ketoconazole Ki, structure D (nM)",14.9,"Gibbs 1999, PMID 9929500"
+"Ketoconazole Ki, plausible range (nM)",4-180,"Greenblatt 2010, PMID 20712450"
+"Enterocyte blood flow (L/h), structure B only",18,Assumed
